@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "ChatApp - Nhắn tin & Gọi điện miễn phí",
+  description: "Ứng dụng nhắn tin và gọi điện miễn phí qua Internet",
 };
 
 export default function RootLayout({
