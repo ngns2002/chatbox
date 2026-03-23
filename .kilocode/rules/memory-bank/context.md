@@ -2,9 +2,9 @@
 
 ## Current State
 
-**Template Status**: ✅ Ready for development
+**App Status**: ✅ ChatApp - Ứng dụng nhắn tin & gọi điện (WhatsApp clone)
 
-The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
+Ứng dụng nhắn tin web đầy đủ tính năng với giao diện tối, màu chủ đạo xanh lá (#25D366), xây dựng với Next.js 16 + TypeScript + Tailwind CSS 4.
 
 ## Recently Completed
 
@@ -14,15 +14,31 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
+- [x] ChatApp - WhatsApp-like web app với đầy đủ 5 tính năng chính
+  - [x] Trang chủ: Danh sách cuộc trò chuyện (ghim, tắt thông báo, tin nhắn chưa đọc)
+  - [x] Giao diện chat: Tin nhắn văn bản, hình ảnh, tin nhắn thoại, trạng thái đọc
+  - [x] Cuộc gọi: Lịch sử cuộc gọi, gọi thoại/video, modal gọi đang diễn ra
+  - [x] Nhóm: Danh sách nhóm, tạo nhóm mới, quản lý thành viên
+  - [x] Trạng thái: Stories 24h, xem/đăng trạng thái văn bản màu sắc
+  - [x] Cài đặt: Hồ sơ, thông báo toggle, quyền riêng tư, giao diện
 
 ## Current Structure
 
 | File/Directory | Purpose | Status |
 |----------------|---------|--------|
-| `src/app/page.tsx` | Home page | ✅ Ready |
-| `src/app/layout.tsx` | Root layout | ✅ Ready |
-| `src/app/globals.css` | Global styles | ✅ Ready |
-| `.kilocode/` | AI context & recipes | ✅ Ready |
+| `src/app/page.tsx` | Trang chủ - danh sách chat | ✅ Done |
+| `src/app/chat/[id]/page.tsx` | Giao diện chat từng cuộc trò chuyện | ✅ Done |
+| `src/app/calls/page.tsx` | Trang cuộc gọi + modal gọi | ✅ Done |
+| `src/app/groups/page.tsx` | Trang nhóm + tạo nhóm | ✅ Done |
+| `src/app/status/page.tsx` | Trang trạng thái (Stories) | ✅ Done |
+| `src/app/settings/page.tsx` | Trang cài đặt đầy đủ | ✅ Done |
+| `src/components/layout/Sidebar.tsx` | Navigation sidebar dọc | ✅ Done |
+| `src/components/layout/ConversationList.tsx` | Danh sách cuộc trò chuyện | ✅ Done |
+| `src/components/layout/ChatWindow.tsx` | Cửa sổ chat chính | ✅ Done |
+| `src/components/ui/Avatar.tsx` | Avatar component với màu random | ✅ Done |
+| `src/components/ui/StatusBadge.tsx` | Badge trạng thái online/offline | ✅ Done |
+| `src/lib/data.ts` | Mock data + types + helpers | ✅ Done |
+| `src/app/globals.css` | CSS variables theme xanh lá | ✅ Done |
 
 ## Current Focus
 
@@ -85,3 +101,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
+| 2026-03-23 | Built full ChatApp (WhatsApp clone): 5 pages, chat UI, calls, groups, status, settings |
